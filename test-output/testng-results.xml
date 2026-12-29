@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-23T14:50:17 IST" name="Suite" finished-at="2026-12-23T14:50:21 IST" duration-ms="3146">
+    <groups>
+    </groups>
+    <test started-at="2026-12-23T14:50:17 IST" name="Test" finished-at="2026-12-23T14:50:21 IST" duration-ms="3146">
+      <class name="com.saucedemo.test.SauceLoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.test.SauceLoginTest@20deea7f]" started-at="2026-12-23T14:50:17 IST" name="setup" finished-at="2026-12-23T14:50:19 IST" duration-ms="1709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.SauceLoginTest@20deea7f]" started-at="2026-12-23T14:50:19 IST" name="sdmethod" finished-at="2026-12-23T14:50:19 IST" duration-ms="23" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.SauceLoginTest.validLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method signature="validLogin()[pri:0, instance:com.saucedemo.test.SauceLoginTest@20deea7f]" started-at="2026-12-23T14:50:19 IST" name="validLogin" finished-at="2026-12-23T14:50:19 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogin -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.SauceLoginTest@20deea7f]" started-at="2026-12-23T14:50:19 IST" name="browserclose" finished-at="2026-12-23T14:50:19 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLogin status=SUCCESS method=SauceLoginTest.validLogin()[pri:0, instance:com.saucedemo.test.SauceLoginTest@20deea7f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo.test.SauceLoginTest@20deea7f]" started-at="2026-12-23T14:50:20 IST" name="teardown" finished-at="2026-12-23T14:50:21 IST" duration-ms="341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.saucedemo.test.SauceLoginTest -->
+      <class name="com.saucedemo.test.CheckoutTest">
+        <test-method signature="verifyinfoText()[pri:1, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="verifyinfoText" finished-at="2026-12-23T14:50:20 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyinfoText -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.CheckoutTest.verifyinfoText()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyinfoText status=SUCCESS method=CheckoutTest.verifyinfoText()[pri:1, instance:com.saucedemo.test.CheckoutTest@6eda5c9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.CheckoutTest.cancelbuttonTextVerify()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method signature="cancelbuttonTextVerify()[pri:2, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="cancelbuttonTextVerify" finished-at="2026-12-23T14:50:20 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cancelbuttonTextVerify -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.CheckoutTest.continuebuttonTextVerify()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cancelbuttonTextVerify status=SUCCESS method=CheckoutTest.cancelbuttonTextVerify()[pri:2, instance:com.saucedemo.test.CheckoutTest@6eda5c9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="continuebuttonTextVerify()[pri:3, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="continuebuttonTextVerify" finished-at="2026-12-23T14:50:20 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- continuebuttonTextVerify -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=continuebuttonTextVerify status=SUCCESS method=CheckoutTest.continuebuttonTextVerify()[pri:3, instance:com.saucedemo.test.CheckoutTest@6eda5c9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="checkoutValues()[pri:4, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="checkoutValues" finished-at="2026-12-23T14:50:20 IST" duration-ms="180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutValues -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.CheckoutTest.checkoutValues()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkoutValues status=SUCCESS method=CheckoutTest.checkoutValues()[pri:4, instance:com.saucedemo.test.CheckoutTest@6eda5c9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="finishClick()[pri:5, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="finishClick" finished-at="2026-12-23T14:50:20 IST" duration-ms="40" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finishClick -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.CheckoutTest.finishClick()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.CheckoutTest@6eda5c9]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=finishClick status=SUCCESS method=CheckoutTest.finishClick()[pri:5, instance:com.saucedemo.test.CheckoutTest@6eda5c9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- com.saucedemo.test.CheckoutTest -->
+      <class name="com.saucedemo.test.CartTest">
+        <test-method signature="cartClick()[pri:1, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="cartClick" finished-at="2026-12-23T14:50:20 IST" duration-ms="57" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartClick -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.CartTest.cartClick()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cartClick status=SUCCESS method=CartTest.cartClick()[pri:1, instance:com.saucedemo.test.CartTest@56620197] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.CartTest.verifycartText()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method signature="verifycartText()[pri:2, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="verifycartText" finished-at="2026-12-23T14:50:20 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifycartText -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifycartText status=SUCCESS method=CartTest.verifycartText()[pri:2, instance:com.saucedemo.test.CartTest@56620197] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="checkbuttonTextVerify()[pri:3, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="checkbuttonTextVerify" finished-at="2026-12-23T14:50:20 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkbuttonTextVerify -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.CartTest.checkbuttonTextVerify()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method signature="continueshopbuttonTextVerify()[pri:4, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="continueshopbuttonTextVerify" finished-at="2026-12-23T14:50:20 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- continueshopbuttonTextVerify -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.CartTest.continueshopbuttonTextVerify()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkbuttonTextVerify status=SUCCESS method=CartTest.checkbuttonTextVerify()[pri:3, instance:com.saucedemo.test.CartTest@56620197] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=continueshopbuttonTextVerify status=SUCCESS method=CartTest.continueshopbuttonTextVerify()[pri:4, instance:com.saucedemo.test.CartTest@56620197] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="checkoutClick()[pri:5, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="checkoutClick" finished-at="2026-12-23T14:50:20 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutClick -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.CartTest.checkoutClick()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.CartTest@56620197]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkoutClick status=SUCCESS method=CartTest.checkoutClick()[pri:5, instance:com.saucedemo.test.CartTest@56620197] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- com.saucedemo.test.CartTest -->
+      <class name="com.saucedemo.test.SauceHomeTest">
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.SauceHomeTest@393671df]" started-at="2026-12-23T14:50:19 IST" name="sdmethod" finished-at="2026-12-23T14:50:19 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.SauceHomeTest.homeVerifyText()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method signature="homeVerifyText()[pri:1, instance:com.saucedemo.test.SauceHomeTest@393671df]" started-at="2026-12-23T14:50:19 IST" name="homeVerifyText" finished-at="2026-12-23T14:50:20 IST" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homeVerifyText -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.SauceHomeTest@393671df]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=homeVerifyText status=SUCCESS method=SauceHomeTest.homeVerifyText()[pri:1, instance:com.saucedemo.test.SauceHomeTest@393671df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.SauceHomeTest@393671df]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.SauceHomeTest.buttonTextVerify()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method signature="buttonTextVerify()[pri:2, instance:com.saucedemo.test.SauceHomeTest@393671df]" started-at="2026-12-23T14:50:20 IST" name="buttonTextVerify" finished-at="2026-12-23T14:50:20 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- buttonTextVerify -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.SauceHomeTest@393671df]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=buttonTextVerify status=SUCCESS method=SauceHomeTest.buttonTextVerify()[pri:2, instance:com.saucedemo.test.SauceHomeTest@393671df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="addAllProducts()[pri:3, instance:com.saucedemo.test.SauceHomeTest@393671df]" started-at="2026-12-23T14:50:20 IST" name="addAllProducts" finished-at="2026-12-23T14:50:20 IST" duration-ms="236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAllProducts -->
+        <test-method is-config="true" signature="sdmethod(java.lang.reflect.Method)[pri:0, instance:com.saucedemo.test.SauceHomeTest@393671df]" started-at="2026-12-23T14:50:20 IST" name="sdmethod" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.saucedemo.test.SauceHomeTest.addAllProducts()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sdmethod -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.saucedemo.test.SauceHomeTest@393671df]" started-at="2026-12-23T14:50:20 IST" name="browserclose" finished-at="2026-12-23T14:50:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addAllProducts status=SUCCESS method=SauceHomeTest.addAllProducts()[pri:3, instance:com.saucedemo.test.SauceHomeTest@393671df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- com.saucedemo.test.SauceHomeTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
